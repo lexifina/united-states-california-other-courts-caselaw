@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of California
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of California, United States, which global-law reads at `united-states/california-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of California, United States, which global-law reads at `united-states/california/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of California in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 726 decisions from 1854-08-01 to the end of the source (Coffey, Cal. Dist. Ct., Myrick, Cal. Rptr. 3d, Cal. Super. Ct., Cal. 4th, Cal. 3d, Colo. L. Rep.).
